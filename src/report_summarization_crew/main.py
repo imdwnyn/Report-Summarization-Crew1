@@ -14,15 +14,15 @@ def run():
         'field': 'Education'
     }
 
-    # Create crew object
-    my_crew = ReportSummarizationCrew().crew()
-
-    # Start execution
-    result = my_crew.kickoff(inputs=inputs)
+    
 
     # If something fails during execution, catch it
     try:
-        result
+        # Create crew object
+        my_crew = ReportSummarizationCrew().crew()
+
+        # Start execution
+        result = my_crew.kickoff(inputs=inputs)
     except Exception as e:
         raise Exception(f"An error occurred while running the crew: {e}")
 
